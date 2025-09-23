@@ -1,0 +1,97 @@
+Build a Food Waste Management System web application with the following requirements:
+
+Core Idea:
+
+Connect people or organizations with surplus food (donors) to charities, NGOs, or food banks (recipients).
+
+Allow recipients to claim available food items and manage distribution.
+
+Reduce food waste and help address hunger.
+
+Features:
+
+User Roles:
+
+Donor (restaurant, individual, grocery store, event organizer)
+
+Recipient (charity, NGO, food bank)
+
+Admin (to manage users and monitor system health)
+
+User Registration & Authentication:
+
+Secure login/sign-up with email & password
+
+Role-based access control (donor, recipient, admin)
+
+Food Donation Module:
+
+Donors can post food details: name, quantity, type (veg/non-veg), expiry date/time, location, and optional image
+
+Perishable item alerts (if close to expiry, notify recipients)
+
+Food Claim Module:
+
+Recipients can search/filter donations by location, type, and urgency
+
+Claim food items and receive pickup instructions
+
+Location-based Matching:
+
+Use geolocation (Google Maps API / OpenStreetMap) to suggest nearest donations to recipients
+
+Tracking & History:
+
+Donors can view history of donated items and impact stats
+
+Recipients can view history of claimed food
+
+Notifications & Alerts:
+
+Email / SMS / push notifications for new donations near recipient’s area
+
+Alerts for items nearing expiry
+
+Admin Dashboard:
+
+Approve/block users
+
+Monitor active donations and claims
+
+Technical Stack:
+
+Frontend: React.js (with TailwindCSS or MUI for UI)
+
+Backend: Node.js + Express (or Django / Spring Boot as alternative)
+
+Database: MongoDB or PostgreSQL
+
+AI/ML Component:
+
+Predict food spoilage time based on type and storage conditions (optional)
+
+Recommend optimal food distribution (match high-quantity donors with nearby large NGOs)
+
+APIs & Services:
+
+Geolocation API for distance calculation
+
+Twilio/SendGrid for notifications
+
+Extra Goals:
+
+Mobile-friendly UI (PWA or React Native)
+
+Analytics dashboard showing total food saved, meals served, CO₂ reduction
+
+Multi-language support
+
+Deliverables:
+
+Complete working code (frontend + backend)
+
+API documentation (Swagger or Postman collection)
+
+Clean UI with role-based access
+
+Sample dataset for testing
